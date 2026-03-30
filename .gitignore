@@ -1,0 +1,142 @@
+Library
+library
+Temp
+temp
+Obj
+obj
+Build
+build
+Builds
+builds
+UserSettings
+usersettings
+MemoryCaptures
+memorycaptures
+Logs
+logs
+**/Assets/AssetStoreTools
+**/assets/assetstoretools
+/Assets/Plugins/PlasticSCM*
+/assets/plugins/PlasticSCM*
+*.private
+*.private.meta
+^*.private.[0-9]+$
+^*.private.[0-9]+.meta$
+.vs
+.vscode
+.idea
+.gradle
+ExportedObj
+.consulo
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+sysinfo.txt
+crashlytics-build.properties
+*.apk
+*.aab
+*.app
+*.unitypackage
+~UnityDirMonSyncFile~*
+**/Assets/AddressableAssetsData/*/*.bin*
+**/assets/addressableassetsdata/*/*.bin*
+**/Assets/StreamingAssets/aa.meta
+**/assets/streamingassets/*/aa/*
+.DS_Store*
+Thumbs.db
+Desktop.ini
+
+# ========== UNITY ==========
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+MemoryCaptures/
+
+# Asset meta data should be included
+!/[Aa]ssets/**/*.meta
+!/[Pp]rojectSettings/**/*.meta
+
+# ========== IDE ==========
+# Visual Studio / VSCode
+.vs/
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Rider
+.idea/
+
+# VSCode
+.vscode/
+
+# ========== OS ==========
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+# ========== UNITY CACHE / BUILD ==========
+sysinfo.txt
+*.apk
+*.aab
+*.unitypackage
+
+# Addressables
+/Assets/AddressableAssetsData/*/*.bin*
+
+# ========== LOGS ==========
+*.log
+
+# ========== IL2CPP ==========
+il2cpp_cache/
+
+# ========== CRASH REPORTS ==========
+crashlytics-build.properties
+
+# ========== DOTS ==========
+[Dd]ots[Tt]emp/
+
+# ========== OPTIONAL (se usar Git LFS depois) ==========
+# *.psd
+# *.fbx
+# *.mp4
+# *.wav
+# ========== PLASTIC SCM ==========
+.plastic/
+ignore.conf
+
+# ========== RECOVERY ==========
+_Recovery/
