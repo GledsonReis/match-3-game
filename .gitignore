@@ -113,6 +113,7 @@ sysinfo.txt
 *.apk
 *.aab
 *.unitypackage
+*.meta
 
 # Addressables
 /Assets/AddressableAssetsData/*/*.bin*
