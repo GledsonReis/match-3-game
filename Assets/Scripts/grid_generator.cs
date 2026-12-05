@@ -54,4 +54,9 @@ public class GridGenerator : MonoBehaviour
     {
         return gridMatrix;
     }
+
+    public float getTileSize()
+    {
+        return tileSize;
+    }
 }

@@ -27,4 +27,19 @@ public class Match
     {
         return pieces.Contains(tile);
     }
+
+    public GameObject getLastPiece()
+    {
+        return pieces[pieces.Count - 1];
+    }
+
+    public GameObject getFirstPiece()
+    {
+        return pieces[0];
+    }
+
+    public bool isAMatch()
+    {
+        return pieces.Count >= 3;
+    }
 }

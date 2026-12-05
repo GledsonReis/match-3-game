@@ -77,15 +77,16 @@ public class PieceSpawner : MonoBehaviour
     {
         GameObject[,] grid = gridGenerator.getGridMatrix();
         GameObject tile = grid[line, column];
+        float tileSize = gridGenerator.getTileSize();
 
         // Sorteia um prefab aleatório
         GameObject prefab = piecePrefabs[Random.Range(0, piecePrefabs.Length)];
 
+        Vector3 position = new Vector3(tile.transform.position.x, tile.transform.position.y + tileSize, tile.transform.position.z);
         // Instancia a peça na posição do tile
-        GameObject piece = Instantiate(prefab, tile.transform.position, Quaternion.identity);
+        GameObject piece = Instantiate(prefab, position, Quaternion.identity);
 
         // Faz o vínculo entre o tile e a peça
         tile.GetComponent<Tile>().setPiece(piece);
-        tile.GetComponent<Tile>().executeFallingAnimation();
     }
 }
